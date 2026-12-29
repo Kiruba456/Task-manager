@@ -1,0 +1,1 @@
+package com.example.catalog;import jakarta.persistence.*;import java.math.BigDecimal;@Entity public class Product{@Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id;public String name;@Column(length=1500) public String description;public String category;public BigDecimal price;public Product(){}}
